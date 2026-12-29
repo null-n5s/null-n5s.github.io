@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Forkado: политика конфиденциальности / Privacy Policy</title>
+<title>Forkado: Privacy Policy</title>
 <style>
 :root { color-scheme: light dark; }
 body { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; font: 1rem/1.6 system-ui, sans-serif; }
@@ -16,7 +16,64 @@ li { margin-bottom: .5rem; }
 </style>
 </head>
 <body>
-<nav aria-label="Language"><a href="#ru">Русский</a><a href="#en" lang="en">English</a></nav>
+<nav aria-label="Language"><a href="#en" lang="en">English</a><a href="#ru" lang="ru">Русский</a><a href="#el" lang="el">Ελληνικά</a><a href="#de" lang="de">Deutsch</a><a href="#fr" lang="fr">Français</a><a href="#es" lang="es">Español</a><a href="#it" lang="it">Italiano</a><a href="#pt" lang="pt">Português</a><a href="#pl" lang="pl">Polski</a><a href="#uk" lang="uk">Українська</a></nav>
+
+<section id="en" lang="en">
+<h1>Forkado Privacy Policy</h1>
+<p>Effective date: December 29, 2026</p>
+<p>Forkado is an Android app that estimates the calories and nutrients in food from a photo, voice or text and saves them to Health Connect. Developer: null-n5s (“we”).</p>
+<p><strong>In short:</strong> we have no servers of our own and do not receive your data. The app has no ads, analytics or accounts. Food photos and descriptions are sent directly to Google Gemini to recognize the food.</p>
+
+<h2>Data the app uses</h2>
+<ul>
+<li><strong>Food photos.</strong> A picture you take with the camera or a photo you pick from your gallery. The app gets no access to your other photos.</li>
+<li><strong>Food descriptions.</strong> Text you type or dictate, and any clarification you add to a photo.</li>
+<li><strong>Voice.</strong> Your phone’s speech recognition service (usually Google’s) turns speech into text. Forkado does not record audio and receives only the resulting text. Your voice is handled under that service’s own terms.</li>
+<li><strong>Nutrition data.</strong> Dish name, weight, calories, protein, fat, carbohydrates, health score and meal type.</li>
+<li><strong>Your Gemini API key.</strong> Needed to send requests to Gemini.</li>
+<li><strong>Speech recognition language,</strong> if you choose one in the settings.</li>
+</ul>
+
+<h2>Who data is shared with</h2>
+<p>When you start recognition, the app sends a reduced copy of the photo or the text description, your clarification, a language code and your API key to the Google Gemini API over a secure connection (HTTPS). This is done only to recognize the food and estimate its nutrients.</p>
+<p>Google processes this data under its own terms: the <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a> and the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>. Under those terms, when the Gemini API is used free of charge, Google may use submitted data to improve its products, and human reviewers may see it. For users in the European Economic Area, Switzerland and the United Kingdom, the paid services terms apply. Do not submit photos or text containing personal or confidential information.</p>
+<p>The app does not share your data with anyone else. We do not sell data or use it for advertising.</p>
+
+<h2>Health Connect</h2>
+<p>Forkado requests two permissions: to write and to read nutrition data.</p>
+<p><strong>Writing.</strong> After you tap the save button, the app writes the dish name, meal type, time, calories, protein, fat and carbohydrates to Health Connect.</p>
+<p><strong>Reading (optional).</strong> If you allow reading, the app gets today’s calorie data from Health Connect, including records from other apps, only to show on the main screen how much you have eaten today. The app does not store this total or send it anywhere, including to Gemini. Without this permission, food recognition and saving meals work as usual.</p>
+<p><strong>Opening Google Health.</strong> Tapping the “Eaten today” card opens the Google Health app (or its Google Play page). Forkado passes no data to it.</p>
+<p>Health Connect data is used only for these features. We do not transfer it to third parties, sell it, or use it for advertising or to determine creditworthiness. The use of Health Connect data complies with the Google Play Health Connect permissions policy, including the Limited Use requirements.</p>
+<p>Other apps can read these records only if you allow them to in Health Connect.</p>
+
+<h2>Storage and security</h2>
+<ul>
+<li>Your Gemini API key is stored only on your phone, encrypted, and is excluded from backups.</li>
+<li>The latest camera picture stays in the app’s temporary folder until you take another one, clear the cache or uninstall the app.</li>
+<li>Nutrition records stay in Health Connect until you delete them.</li>
+<li>The chosen speech recognition language is stored on the phone and may be included in the Android backup in your Google account.</li>
+<li>Google determines how long data sent to Gemini is kept.</li>
+</ul>
+
+<h2>How to delete data</h2>
+<ul>
+<li><strong>API key:</strong> tap “Delete” in the Forkado settings. You can revoke the key itself in Google AI Studio.</li>
+<li><strong>Nutrition records:</strong> delete them in Health Connect. You can also revoke Forkado’s permissions there. Uninstalling Forkado may not remove records it has already saved.</li>
+<li><strong>Data on the phone:</strong> clear Forkado’s data in Android settings or uninstall the app.</li>
+<li><strong>Data held by Google:</strong> Google manages it, so please follow the Google terms linked above.</li>
+</ul>
+<p>We do not hold your data, so there is nothing for us to delete on our side.</p>
+
+<h2>Children</h2>
+<p>The app is not intended for children, and we do not knowingly collect their data.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version and date will appear on this page.</p>
+
+<h2>Contact</h2>
+<p>For privacy questions, email the developer: <a href="mailto:forkado.app.support@gmail.com">forkado.app.support@gmail.com</a>. Do not include your API key.</p>
+</section>
 
 <section id="ru" lang="ru">
 <h1>Политика конфиденциальности Forkado</h1>
@@ -75,61 +132,404 @@ li { margin-bottom: .5rem; }
 <p>По вопросам о конфиденциальности пишите разработчику: <a href="mailto:forkado.app.support@gmail.com">forkado.app.support@gmail.com</a>. Не присылайте в письме ключ API.</p>
 </section>
 
-<section id="en" lang="en">
-<h1>Forkado Privacy Policy</h1>
-<p>Effective date: December 29, 2026</p>
-<p>Forkado is an Android app that estimates the calories and nutrients in food from a photo, voice or text and saves them to Health Connect. Developer: null-n5s (“we”).</p>
-<p><strong>In short:</strong> we have no servers of our own and do not receive your data. The app has no ads, analytics or accounts. Food photos and descriptions are sent directly to Google Gemini to recognize the food.</p>
-
-<h2>Data the app uses</h2>
+<section id="el" lang="el">
+<h1>Πολιτική απορρήτου του Forkado</h1>
+<p>Ημερομηνία ισχύος: 29 Δεκεμβρίου 2026</p>
+<p>Η μετάφραση παρέχεται για διευκόλυνση· σε περίπτωση διαφοράς υπερισχύει το αγγλικό κείμενο.</p>
+<p>Το Forkado είναι μια εφαρμογή Android που εκτιμά τις θερμίδες και τα θρεπτικά συστατικά του φαγητού από φωτογραφία, φωνή ή κείμενο και τα αποθηκεύει στο Health Connect. Προγραμματιστής: null-n5s («εμείς»).</p>
+<p><strong>Με λίγα λόγια:</strong> δεν έχουμε δικούς μας διακομιστές και δεν λαμβάνουμε τα δεδομένα σας. Η εφαρμογή δεν έχει διαφημίσεις, αναλυτικά στοιχεία ή λογαριασμούς. Οι φωτογραφίες και οι περιγραφές φαγητού αποστέλλονται απευθείας στο Google Gemini για την αναγνώριση του φαγητού.</p>
+<h2>Δεδομένα που χρησιμοποιεί η εφαρμογή</h2>
 <ul>
-<li><strong>Food photos.</strong> A picture you take with the camera or a photo you pick from your gallery. The app gets no access to your other photos.</li>
-<li><strong>Food descriptions.</strong> Text you type or dictate, and any clarification you add to a photo.</li>
-<li><strong>Voice.</strong> Your phone’s speech recognition service (usually Google’s) turns speech into text. Forkado does not record audio and receives only the resulting text. Your voice is handled under that service’s own terms.</li>
-<li><strong>Nutrition data.</strong> Dish name, weight, calories, protein, fat, carbohydrates, health score and meal type.</li>
-<li><strong>Your Gemini API key.</strong> Needed to send requests to Gemini.</li>
-<li><strong>Speech recognition language,</strong> if you choose one in the settings.</li>
+<li><strong>Φωτογραφίες φαγητού.</strong> Φωτογραφία από την κάμερα ή από τη συλλογή που επιλέγετε εσείς. Η εφαρμογή δεν αποκτά πρόσβαση στις υπόλοιπες φωτογραφίες σας.</li>
+<li><strong>Περιγραφές φαγητού.</strong> Κείμενο που πληκτρολογείτε ή υπαγορεύετε και διευκρινίσεις για μια φωτογραφία.</li>
+<li><strong>Φωνή.</strong> Η υπηρεσία αναγνώρισης ομιλίας του τηλεφώνου σας (συνήθως της Google) μετατρέπει την ομιλία σε κείμενο. Το Forkado δεν ηχογραφεί και λαμβάνει μόνο το κείμενο. Η φωνή σας υπόκειται στους όρους εκείνης της υπηρεσίας.</li>
+<li><strong>Διατροφικά δεδομένα.</strong> Όνομα πιάτου, βάρος, θερμίδες, πρωτεΐνες, λιπαρά, υδατάνθρακες, βαθμολογία υγιεινότητας και τύπος γεύματος.</li>
+<li><strong>Το κλειδί σας Gemini API.</strong> Απαιτείται για τα αιτήματα προς το Gemini.</li>
+<li><strong>Γλώσσα αναγνώρισης ομιλίας,</strong> εφόσον την επιλέξετε στις ρυθμίσεις.</li>
 </ul>
-
-<h2>Who data is shared with</h2>
-<p>When you start recognition, the app sends a reduced copy of the photo or the text description, your clarification, a language code and your API key to the Google Gemini API over a secure connection (HTTPS). This is done only to recognize the food and estimate its nutrients.</p>
-<p>Google processes this data under its own terms: the <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a> and the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>. Under those terms, when the Gemini API is used free of charge, Google may use submitted data to improve its products, and human reviewers may see it. For users in the European Economic Area, Switzerland and the United Kingdom, the paid services terms apply. Do not submit photos or text containing personal or confidential information.</p>
-<p>The app does not share your data with anyone else. We do not sell data or use it for advertising.</p>
-
+<h2>Με ποιους κοινοποιούνται τα δεδομένα</h2>
+<p>Όταν ξεκινάτε την αναγνώριση, η εφαρμογή στέλνει με ασφαλή σύνδεση (HTTPS) στο Google Gemini API ένα σμικρυμένο αντίγραφο της φωτογραφίας ή το κείμενο της περιγραφής, τη διευκρίνισή σας, τον κωδικό γλώσσας και το κλειδί API σας. Αυτό γίνεται μόνο για την αναγνώριση του φαγητού και την εκτίμηση των θρεπτικών συστατικών.</p>
+<p>Η Google επεξεργάζεται αυτά τα δεδομένα με τους δικούς της όρους: <a href="https://ai.google.dev/gemini-api/terms">όρους του Gemini API</a> και <a href="https://policies.google.com/privacy?hl=el">την Πολιτική απορρήτου της Google</a>. Σύμφωνα με αυτούς, κατά τη δωρεάν χρήση του Gemini API η Google μπορεί να χρησιμοποιεί τα δεδομένα για τη βελτίωση των προϊόντων της και αυτά μπορεί να εξετάζονται από ανθρώπους. Για χρήστες στον Ευρωπαϊκό Οικονομικό Χώρο, την Ελβετία και το Ηνωμένο Βασίλειο ισχύουν οι όροι των υπηρεσιών επί πληρωμή. Μην υποβάλλετε φωτογραφίες ή κείμενο με προσωπικές ή εμπιστευτικές πληροφορίες.</p>
+<p>Η εφαρμογή δεν κοινοποιεί τα δεδομένα σας σε κανέναν άλλο. Δεν πουλάμε δεδομένα και δεν τα χρησιμοποιούμε για διαφήμιση.</p>
 <h2>Health Connect</h2>
-<p>Forkado requests two permissions: to write and to read nutrition data.</p>
-<p><strong>Writing.</strong> After you tap the save button, the app writes the dish name, meal type, time, calories, protein, fat and carbohydrates to Health Connect.</p>
-<p><strong>Reading (optional).</strong> If you allow reading, the app gets today’s calorie data from Health Connect, including records from other apps, only to show on the main screen how much you have eaten today. The app does not store this total or send it anywhere, including to Gemini. Without this permission, food recognition and saving meals work as usual.</p>
-<p><strong>Opening Google Health.</strong> Tapping the “Eaten today” card opens the Google Health app (or its Google Play page). Forkado passes no data to it.</p>
-<p>Health Connect data is used only for these features. We do not transfer it to third parties, sell it, or use it for advertising or to determine creditworthiness. The use of Health Connect data complies with the Google Play Health Connect permissions policy, including the Limited Use requirements.</p>
-<p>Other apps can read these records only if you allow them to in Health Connect.</p>
-
-<h2>Storage and security</h2>
+<p>Το Forkado ζητά δύο άδειες: εγγραφής και ανάγνωσης διατροφικών δεδομένων.</p>
+<p><strong>Εγγραφή.</strong> Αφού πατήσετε αποθήκευση, η εφαρμογή γράφει στο Health Connect το όνομα του πιάτου, τον τύπο γεύματος, την ώρα, τις θερμίδες, τις πρωτεΐνες, τα λιπαρά και τους υδατάνθρακες.</p>
+<p><strong>Ανάγνωση (προαιρετική).</strong> Αν την επιτρέψετε, η εφαρμογή λαμβάνει τις σημερινές θερμίδες, μαζί με εγγραφές άλλων εφαρμογών, μόνο για να δείξει στην κύρια οθόνη πόσα έχετε φάει σήμερα. Το σύνολο δεν αποθηκεύεται και δεν αποστέλλεται πουθενά, ούτε στο Gemini. Χωρίς την άδεια, η αναγνώριση και η αποθήκευση λειτουργούν κανονικά.</p>
+<p><strong>Άνοιγμα του Google Health.</strong> Πατώντας την κάρτα «Eaten today» ανοίγει η εφαρμογή Google Health (ή η σελίδα της στο Google Play). Το Forkado δεν της μεταβιβάζει δεδομένα.</p>
+<p>Τα δεδομένα του Health Connect χρησιμοποιούνται μόνο για αυτές τις λειτουργίες. Δεν τα μεταβιβάζουμε σε τρίτους, δεν τα πουλάμε και δεν τα χρησιμοποιούμε για διαφήμιση ή αξιολόγηση πιστοληπτικής ικανότητας. Η χρήση τους συμμορφώνεται με την πολιτική αδειών Health Connect του Google Play, συμπεριλαμβανομένων των απαιτήσεων περιορισμένης χρήσης (Limited Use).</p>
+<p>Άλλες εφαρμογές μπορούν να διαβάσουν αυτές τις εγγραφές μόνο αν το επιτρέψετε στο Health Connect.</p>
+<h2>Αποθήκευση και ασφάλεια</h2>
 <ul>
-<li>Your Gemini API key is stored only on your phone, encrypted, and is excluded from backups.</li>
-<li>The latest camera picture stays in the app’s temporary folder until you take another one, clear the cache or uninstall the app.</li>
-<li>Nutrition records stay in Health Connect until you delete them.</li>
-<li>The chosen speech recognition language is stored on the phone and may be included in the Android backup in your Google account.</li>
-<li>Google determines how long data sent to Gemini is kept.</li>
+<li>Το κλειδί Gemini API αποθηκεύεται μόνο στο τηλέφωνό σας, κρυπτογραφημένο, και εξαιρείται από τα αντίγραφα ασφαλείας.</li>
+<li>Η τελευταία φωτογραφία της κάμερας μένει στον προσωρινό φάκελο της εφαρμογής μέχρι να τραβήξετε άλλη, να καθαρίσετε την προσωρινή μνήμη ή να απεγκαταστήσετε την εφαρμογή.</li>
+<li>Οι διατροφικές εγγραφές μένουν στο Health Connect μέχρι να τις διαγράψετε.</li>
+<li>Η γλώσσα αναγνώρισης ομιλίας αποθηκεύεται στο τηλέφωνο και μπορεί να περιληφθεί στο αντίγραφο ασφαλείας Android του λογαριασμού σας Google.</li>
+<li>Ο χρόνος διατήρησης των δεδομένων που στάλθηκαν στο Gemini καθορίζεται από τη Google.</li>
 </ul>
-
-<h2>How to delete data</h2>
+<h2>Πώς διαγράφετε δεδομένα</h2>
 <ul>
-<li><strong>API key:</strong> tap “Delete” in the Forkado settings. You can revoke the key itself in Google AI Studio.</li>
-<li><strong>Nutrition records:</strong> delete them in Health Connect. You can also revoke Forkado’s permissions there. Uninstalling Forkado may not remove records it has already saved.</li>
-<li><strong>Data on the phone:</strong> clear Forkado’s data in Android settings or uninstall the app.</li>
-<li><strong>Data held by Google:</strong> Google manages it, so please follow the Google terms linked above.</li>
+<li><strong>Κλειδί API:</strong> πατήστε «Delete» στις ρυθμίσεις του Forkado. Το ίδιο το κλειδί ανακαλείται στο Google AI Studio.</li>
+<li><strong>Διατροφικές εγγραφές:</strong> διαγράψτε τις στο Health Connect, όπου μπορείτε και να ανακαλέσετε τις άδειες. Η απεγκατάσταση του Forkado μπορεί να μην τις αφαιρέσει.</li>
+<li><strong>Δεδομένα στο τηλέφωνο:</strong> καθαρίστε τα δεδομένα της εφαρμογής στις ρυθμίσεις Android ή απεγκαταστήστε την.</li>
+<li><strong>Δεδομένα στη Google:</strong> τα διαχειρίζεται η Google σύμφωνα με τους παραπάνω όρους.</li>
 </ul>
-<p>We do not hold your data, so there is nothing for us to delete on our side.</p>
+<p>Δεν διατηρούμε δεδομένα σας, επομένως δεν υπάρχει κάτι να διαγράψουμε από τη δική μας πλευρά.</p>
+<h2>Παιδιά</h2>
+<p>Η εφαρμογή δεν προορίζεται για παιδιά και δεν συλλέγουμε εν γνώσει μας δεδομένα τους.</p>
+<h2>Αλλαγές</h2>
+<p>Αν αλλάξει η πολιτική, η νέα έκδοση και ημερομηνία θα εμφανιστούν σε αυτή τη σελίδα.</p>
+<h2>Επικοινωνία</h2>
+<p>Για ερωτήσεις απορρήτου γράψτε στο <a href="mailto:forkado.app.support@gmail.com">forkado.app.support@gmail.com</a>. Μην συμπεριλάβετε το κλειδί API.</p>
+</section>
 
-<h2>Children</h2>
-<p>The app is not intended for children, and we do not knowingly collect their data.</p>
+<section id="de" lang="de">
+<h1>Datenschutzerklärung von Forkado</h1>
+<p>Gültig ab: 29. Dezember 2026</p>
+<p>Diese Übersetzung dient der Verständlichkeit; bei Abweichungen gilt die englische Fassung.</p>
+<p>Forkado ist eine Android-App, die Kalorien und Nährwerte von Speisen anhand von Foto, Sprache oder Text schätzt und in Health Connect speichert. Entwickler: null-n5s („wir“).</p>
+<p><strong>Kurz gesagt:</strong> Wir haben keine eigenen Server und erhalten Ihre Daten nicht. Die App enthält keine Werbung, keine Analysetools und keine Konten. Fotos und Beschreibungen Ihres Essens werden zur Erkennung direkt an Google Gemini gesendet.</p>
+<h2>Welche Daten die App nutzt</h2>
+<ul>
+<li><strong>Essensfotos.</strong> Eine Kameraaufnahme oder ein von Ihnen ausgewähltes Foto aus der Galerie. Auf Ihre übrigen Fotos hat die App keinen Zugriff.</li>
+<li><strong>Beschreibungen.</strong> Getippter oder diktierter Text sowie Ergänzungen zu einem Foto.</li>
+<li><strong>Sprache.</strong> Der Spracherkennungsdienst Ihres Telefons (meist von Google) wandelt Sprache in Text um. Forkado nimmt keinen Ton auf und erhält nur den Text. Für Ihre Stimme gelten die Bedingungen dieses Dienstes.</li>
+<li><strong>Ernährungsdaten.</strong> Gericht, Gewicht, Kalorien, Eiweiß, Fett, Kohlenhydrate, Gesundheitsbewertung und Art der Mahlzeit.</li>
+<li><strong>Ihr Gemini-API-Schlüssel.</strong> Für Anfragen an Gemini erforderlich.</li>
+<li><strong>Sprache der Spracherkennung,</strong> falls Sie eine in den Einstellungen wählen.</li>
+</ul>
+<h2>An wen Daten weitergegeben werden</h2>
+<p>Wenn Sie die Erkennung starten, sendet die App über eine verschlüsselte Verbindung (HTTPS) eine verkleinerte Kopie des Fotos oder den Beschreibungstext, Ihre Ergänzung, einen Sprachcode und Ihren API-Schlüssel an die Google Gemini API. Dies dient nur dazu, das Essen zu erkennen und die Nährwerte zu schätzen.</p>
+<p>Google verarbeitet diese Daten nach eigenen Bedingungen: <a href="https://ai.google.dev/gemini-api/terms">Nutzungsbedingungen der Gemini API</a> und <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von Google</a>. Demnach darf Google bei kostenloser Nutzung der Gemini API die Daten zur Verbesserung seiner Produkte verwenden, und Menschen können sie prüfen. Für Nutzer im Europäischen Wirtschaftsraum, in der Schweiz und im Vereinigten Königreich gelten die Bedingungen der kostenpflichtigen Dienste. Senden Sie keine Fotos oder Texte mit persönlichen oder vertraulichen Informationen.</p>
+<p>Die App gibt Ihre Daten an niemanden sonst weiter. Wir verkaufen keine Daten und nutzen sie nicht für Werbung.</p>
+<h2>Health Connect</h2>
+<p>Forkado fordert zwei Berechtigungen an: Ernährungsdaten schreiben und lesen.</p>
+<p><strong>Schreiben.</strong> Nachdem Sie auf Speichern getippt haben, schreibt die App Gericht, Mahlzeit, Uhrzeit, Kalorien, Eiweiß, Fett und Kohlenhydrate in Health Connect.</p>
+<p><strong>Lesen (optional).</strong> Wenn Sie es erlauben, ruft die App die heutigen Kaloriendaten ab, auch Einträge anderer Apps, nur um auf dem Startbildschirm anzuzeigen, wie viel Sie heute gegessen haben. Diese Summe wird weder gespeichert noch gesendet, auch nicht an Gemini. Ohne diese Berechtigung funktionieren Erkennung und Speichern wie gewohnt.</p>
+<p><strong>Google Health öffnen.</strong> Ein Tipp auf die Karte „Eaten today“ öffnet die App Google Health (oder ihre Seite bei Google Play). Forkado übergibt ihr keine Daten.</p>
+<p>Health-Connect-Daten werden nur für diese Funktionen verwendet. Wir geben sie nicht an Dritte weiter, verkaufen sie nicht und nutzen sie weder für Werbung noch zur Bewertung der Kreditwürdigkeit. Die Nutzung entspricht der Google-Play-Richtlinie zu Health-Connect-Berechtigungen einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use).</p>
+<p>Andere Apps können diese Einträge nur lesen, wenn Sie es ihnen in Health Connect erlauben.</p>
+<h2>Speicherung und Sicherheit</h2>
+<ul>
+<li>Der Gemini-API-Schlüssel wird nur verschlüsselt auf Ihrem Telefon gespeichert und ist von Backups ausgeschlossen.</li>
+<li>Das letzte Kamerafoto bleibt im temporären Ordner der App, bis Sie ein neues aufnehmen, den Cache leeren oder die App deinstallieren.</li>
+<li>Ernährungseinträge bleiben in Health Connect, bis Sie sie löschen.</li>
+<li>Die gewählte Sprache der Spracherkennung wird auf dem Telefon gespeichert und kann im Android-Backup Ihres Google-Kontos enthalten sein.</li>
+<li>Wie lange an Gemini gesendete Daten aufbewahrt werden, bestimmt Google.</li>
+</ul>
+<h2>Daten löschen</h2>
+<ul>
+<li><strong>API-Schlüssel:</strong> tippen Sie in den Einstellungen von Forkado auf „Delete“. Den Schlüssel selbst können Sie in Google AI Studio widerrufen.</li>
+<li><strong>Ernährungseinträge:</strong> löschen Sie sie in Health Connect. Dort können Sie auch Berechtigungen entziehen. Die Deinstallation entfernt gespeicherte Einträge möglicherweise nicht.</li>
+<li><strong>Daten auf dem Telefon:</strong> löschen Sie die App-Daten in den Android-Einstellungen oder deinstallieren Sie die App.</li>
+<li><strong>Daten bei Google:</strong> diese verwaltet Google gemäß den oben verlinkten Bedingungen.</li>
+</ul>
+<p>Wir besitzen keine Daten von Ihnen und haben daher auf unserer Seite nichts zu löschen.</p>
+<h2>Kinder</h2>
+<p>Die App ist nicht für Kinder bestimmt, und wir erheben wissentlich keine Daten von ihnen.</p>
+<h2>Änderungen</h2>
+<p>Bei Änderungen erscheinen die neue Fassung und das Datum auf dieser Seite.</p>
+<h2>Kontakt</h2>
+<p>Fragen zum Datenschutz an <a href="mailto:forkado.app.support@gmail.com">forkado.app.support@gmail.com</a>. Senden Sie nicht Ihren API-Schlüssel mit.</p>
+</section>
 
-<h2>Changes</h2>
-<p>If this policy changes, the new version and date will appear on this page.</p>
-
+<section id="fr" lang="fr">
+<h1>Politique de confidentialité de Forkado</h1>
+<p>Date d’entrée en vigueur : 29 décembre 2026</p>
+<p>Cette traduction est fournie pour faciliter la lecture ; en cas de divergence, la version anglaise prévaut.</p>
+<p>Forkado est une application Android qui estime les calories et les nutriments des aliments à partir d’une photo, de la voix ou d’un texte et les enregistre dans Health Connect. Développeur : null-n5s (« nous »).</p>
+<p><strong>En bref :</strong> nous n’avons pas de serveurs et ne recevons pas vos données. L’application ne contient ni publicité, ni outils d’analyse, ni comptes. Les photos et descriptions des aliments sont envoyées directement à Google Gemini pour les reconnaître.</p>
+<h2>Données utilisées par l’application</h2>
+<ul>
+<li><strong>Photos d’aliments.</strong> Une photo prise avec l’appareil ou choisie par vous dans la galerie. L’application n’accède pas à vos autres photos.</li>
+<li><strong>Descriptions.</strong> Le texte saisi ou dicté et les précisions ajoutées à une photo.</li>
+<li><strong>Voix.</strong> Le service de reconnaissance vocale de votre téléphone (généralement celui de Google) transforme la parole en texte. Forkado n’enregistre pas le son et ne reçoit que le texte. Votre voix est régie par les conditions de ce service.</li>
+<li><strong>Données nutritionnelles.</strong> Nom du plat, poids, calories, protéines, lipides, glucides, score santé et type de repas.</li>
+<li><strong>Votre clé API Gemini.</strong> Nécessaire pour les requêtes à Gemini.</li>
+<li><strong>Langue de reconnaissance vocale,</strong> si vous la choisissez dans les réglages.</li>
+</ul>
+<h2>Avec qui les données sont partagées</h2>
+<p>Lorsque vous lancez la reconnaissance, l’application envoie à l’API Google Gemini, par une connexion sécurisée (HTTPS), une copie réduite de la photo ou le texte de la description, votre précision, un code de langue et votre clé API, uniquement pour reconnaître les aliments et estimer leurs nutriments.</p>
+<p>Google traite ces données selon ses propres conditions : <a href="https://ai.google.dev/gemini-api/terms">conditions de l’API Gemini</a> et <a href="https://policies.google.com/privacy?hl=fr">règles de confidentialité de Google</a>. En vertu de celles-ci, lorsque l’API Gemini est utilisée gratuitement, Google peut se servir des données pour améliorer ses produits et des personnes peuvent les examiner. Pour les utilisateurs de l’Espace économique européen, de Suisse et du Royaume-Uni, les conditions des services payants s’appliquent. N’envoyez pas de photos ou de textes contenant des informations personnelles ou confidentielles.</p>
+<p>L’application ne partage vos données avec personne d’autre. Nous ne vendons pas de données et ne les utilisons pas à des fins publicitaires.</p>
+<h2>Health Connect</h2>
+<p>Forkado demande deux autorisations : écrire et lire les données nutritionnelles.</p>
+<p><strong>Écriture.</strong> Lorsque vous appuyez sur Enregistrer, l’application écrit dans Health Connect le nom du plat, le type de repas, l’heure, les calories, les protéines, les lipides et les glucides.</p>
+<p><strong>Lecture (facultative).</strong> Si vous l’autorisez, l’application lit les calories du jour, y compris les entrées d’autres applications, uniquement pour afficher sur l’écran principal ce que vous avez mangé aujourd’hui. Ce total n’est ni conservé ni envoyé, y compris à Gemini. Sans cette autorisation, la reconnaissance et l’enregistrement fonctionnent normalement.</p>
+<p><strong>Ouverture de Google Health.</strong> Toucher la carte « Eaten today » ouvre l’application Google Health (ou sa page Google Play). Forkado ne lui transmet aucune donnée.</p>
+<p>Les données Health Connect servent uniquement à ces fonctions. Nous ne les transférons pas à des tiers, ne les vendons pas et ne les utilisons ni pour la publicité ni pour évaluer la solvabilité. Leur utilisation respecte le règlement Google Play sur les autorisations Health Connect, y compris les exigences d’utilisation limitée (Limited Use).</p>
+<p>D’autres applications ne peuvent lire ces entrées que si vous les y autorisez dans Health Connect.</p>
+<h2>Conservation et sécurité</h2>
+<ul>
+<li>La clé API Gemini est conservée uniquement sur votre téléphone, chiffrée, et exclue des sauvegardes.</li>
+<li>La dernière photo prise reste dans le dossier temporaire de l’application jusqu’à la suivante, au vidage du cache ou à la désinstallation.</li>
+<li>Les données nutritionnelles restent dans Health Connect jusqu’à ce que vous les supprimiez.</li>
+<li>La langue de reconnaissance vocale est conservée sur le téléphone et peut figurer dans la sauvegarde Android de votre compte Google.</li>
+<li>Google détermine la durée de conservation des données envoyées à Gemini.</li>
+</ul>
+<h2>Comment supprimer les données</h2>
+<ul>
+<li><strong>Clé API :</strong> appuyez sur « Delete » dans les réglages de Forkado. La clé elle-même peut être révoquée dans Google AI Studio.</li>
+<li><strong>Données nutritionnelles :</strong> supprimez-les dans Health Connect, où vous pouvez aussi retirer les autorisations. La désinstallation peut ne pas les effacer.</li>
+<li><strong>Données sur le téléphone :</strong> effacez les données de l’application dans les réglages Android ou désinstallez-la.</li>
+<li><strong>Données chez Google :</strong> elles sont gérées par Google selon les conditions ci-dessus.</li>
+</ul>
+<p>Nous ne détenons pas vos données et n’avons donc rien à supprimer de notre côté.</p>
+<h2>Enfants</h2>
+<p>L’application n’est pas destinée aux enfants et nous ne collectons pas sciemment leurs données.</p>
+<h2>Modifications</h2>
+<p>En cas de modification, la nouvelle version et sa date figureront sur cette page.</p>
 <h2>Contact</h2>
-<p>For privacy questions, email the developer: <a href="mailto:forkado.app.support@gmail.com">forkado.app.support@gmail.com</a>. Do not include your API key.</p>
+<p>Pour toute question sur la confidentialité, écrivez à <a href="mailto:forkado.app.support@gmail.com">forkado.app.support@gmail.com</a>. N’incluez pas votre clé API.</p>
+</section>
+
+<section id="es" lang="es">
+<h1>Política de privacidad de Forkado</h1>
+<p>Fecha de entrada en vigor: 29 de diciembre de 2026</p>
+<p>Esta traducción se ofrece para facilitar la lectura; en caso de discrepancia prevalece la versión en inglés.</p>
+<p>Forkado es una aplicación Android que estima las calorías y los nutrientes de la comida a partir de una foto, la voz o un texto y los guarda en Health Connect. Desarrollador: null-n5s («nosotros»).</p>
+<p><strong>En resumen:</strong> no tenemos servidores propios y no recibimos sus datos. La aplicación no tiene anuncios, analíticas ni cuentas. Las fotos y descripciones de comida se envían directamente a Google Gemini para reconocerlas.</p>
+<h2>Datos que usa la aplicación</h2>
+<ul>
+<li><strong>Fotos de comida.</strong> Una foto hecha con la cámara o elegida por usted en la galería. La aplicación no accede a sus otras fotos.</li>
+<li><strong>Descripciones.</strong> El texto que escribe o dicta y las aclaraciones que añade a una foto.</li>
+<li><strong>Voz.</strong> El servicio de reconocimiento de voz de su teléfono (normalmente de Google) convierte el habla en texto. Forkado no graba audio y solo recibe el texto. Su voz se rige por las condiciones de ese servicio.</li>
+<li><strong>Datos nutricionales.</strong> Nombre del plato, peso, calorías, proteínas, grasas, carbohidratos, puntuación de salud y tipo de comida.</li>
+<li><strong>Su clave de la API de Gemini.</strong> Necesaria para las solicitudes a Gemini.</li>
+<li><strong>Idioma de reconocimiento de voz,</strong> si elige uno en los ajustes.</li>
+</ul>
+<h2>Con quién se comparten los datos</h2>
+<p>Cuando inicia el reconocimiento, la aplicación envía a la API de Google Gemini, mediante una conexión segura (HTTPS), una copia reducida de la foto o el texto de la descripción, su aclaración, un código de idioma y su clave de API, solo para reconocer la comida y estimar sus nutrientes.</p>
+<p>Google trata estos datos según sus propias condiciones: <a href="https://ai.google.dev/gemini-api/terms">condiciones de la API de Gemini</a> y <a href="https://policies.google.com/privacy?hl=es">la Política de Privacidad de Google</a>. Según ellas, cuando la API de Gemini se usa gratis, Google puede utilizar los datos para mejorar sus productos y personas pueden revisarlos. Para los usuarios del Espacio Económico Europeo, Suiza y el Reino Unido se aplican las condiciones de los servicios de pago. No envíe fotos ni textos con información personal o confidencial.</p>
+<p>La aplicación no comparte sus datos con nadie más. No vendemos datos ni los usamos para publicidad.</p>
+<h2>Health Connect</h2>
+<p>Forkado solicita dos permisos: escribir y leer datos nutricionales.</p>
+<p><strong>Escritura.</strong> Al pulsar Guardar, la aplicación escribe en Health Connect el nombre del plato, el tipo de comida, la hora, las calorías, las proteínas, las grasas y los carbohidratos.</p>
+<p><strong>Lectura (opcional).</strong> Si la permite, la aplicación obtiene las calorías de hoy, incluidos registros de otras aplicaciones, solo para mostrar en la pantalla principal cuánto ha comido hoy. No almacena ni envía ese total, tampoco a Gemini. Sin este permiso, el reconocimiento y el guardado funcionan igual.</p>
+<p><strong>Apertura de Google Health.</strong> Al tocar la tarjeta «Eaten today» se abre la aplicación Google Health (o su página en Google Play). Forkado no le transmite datos.</p>
+<p>Los datos de Health Connect se usan solo para estas funciones. No los transferimos a terceros, no los vendemos ni los usamos para publicidad o para evaluar la solvencia. Su uso cumple la política de permisos de Health Connect de Google Play, incluidos los requisitos de uso limitado (Limited Use).</p>
+<p>Otras aplicaciones solo pueden leer estos registros si usted lo permite en Health Connect.</p>
+<h2>Almacenamiento y seguridad</h2>
+<ul>
+<li>La clave de la API de Gemini se guarda solo en su teléfono, cifrada, y queda excluida de las copias de seguridad.</li>
+<li>La última foto de la cámara permanece en la carpeta temporal de la aplicación hasta que haga otra, borre la caché o desinstale la aplicación.</li>
+<li>Los registros nutricionales permanecen en Health Connect hasta que los elimine.</li>
+<li>El idioma de reconocimiento de voz se guarda en el teléfono y puede incluirse en la copia de seguridad de Android de su cuenta de Google.</li>
+<li>Google determina cuánto tiempo conserva los datos enviados a Gemini.</li>
+</ul>
+<h2>Cómo eliminar los datos</h2>
+<ul>
+<li><strong>Clave de API:</strong> pulse «Delete» en los ajustes de Forkado. Puede revocar la clave en Google AI Studio.</li>
+<li><strong>Registros nutricionales:</strong> elimínelos en Health Connect, donde también puede retirar los permisos. Desinstalar Forkado puede no borrarlos.</li>
+<li><strong>Datos en el teléfono:</strong> borre los datos de la aplicación en los ajustes de Android o desinstálela.</li>
+<li><strong>Datos en Google:</strong> los gestiona Google según las condiciones anteriores.</li>
+</ul>
+<p>No conservamos sus datos, así que no tenemos nada que eliminar por nuestra parte.</p>
+<h2>Menores</h2>
+<p>La aplicación no está dirigida a niños y no recopilamos sus datos a sabiendas.</p>
+<h2>Cambios</h2>
+<p>Si la política cambia, la nueva versión y su fecha aparecerán en esta página.</p>
+<h2>Contacto</h2>
+<p>Para consultas de privacidad escriba a <a href="mailto:forkado.app.support@gmail.com">forkado.app.support@gmail.com</a>. No incluya su clave de API.</p>
+</section>
+
+<section id="it" lang="it">
+<h1>Informativa sulla privacy di Forkado</h1>
+<p>Data di entrata in vigore: 29 dicembre 2026</p>
+<p>Questa traduzione è fornita per comodità; in caso di differenze prevale la versione inglese.</p>
+<p>Forkado è un’app Android che stima calorie e nutrienti del cibo da una foto, dalla voce o da un testo e li salva in Health Connect. Sviluppatore: null-n5s («noi»).</p>
+<p><strong>In breve:</strong> non abbiamo server e non riceviamo i tuoi dati. L’app non contiene pubblicità, strumenti di analisi né account. Foto e descrizioni del cibo vengono inviate direttamente a Google Gemini per riconoscerlo.</p>
+<h2>Dati usati dall’app</h2>
+<ul>
+<li><strong>Foto del cibo.</strong> Uno scatto con la fotocamera o una foto scelta da te nella galleria. L’app non accede alle altre foto.</li>
+<li><strong>Descrizioni.</strong> Testo digitato o dettato e precisazioni aggiunte a una foto.</li>
+<li><strong>Voce.</strong> Il servizio di riconoscimento vocale del telefono (di solito di Google) trasforma il parlato in testo. Forkado non registra audio e riceve solo il testo. Alla tua voce si applicano le condizioni di quel servizio.</li>
+<li><strong>Dati nutrizionali.</strong> Nome del piatto, peso, calorie, proteine, grassi, carboidrati, punteggio salute e tipo di pasto.</li>
+<li><strong>La tua chiave API Gemini.</strong> Necessaria per le richieste a Gemini.</li>
+<li><strong>Lingua del riconoscimento vocale,</strong> se la scegli nelle impostazioni.</li>
+</ul>
+<h2>Con chi vengono condivisi i dati</h2>
+<p>Quando avvii il riconoscimento, l’app invia all’API Google Gemini, tramite connessione sicura (HTTPS), una copia ridotta della foto o il testo della descrizione, la tua precisazione, un codice lingua e la tua chiave API, solo per riconoscere il cibo e stimarne i nutrienti.</p>
+<p>Google tratta questi dati secondo le proprie condizioni: <a href="https://ai.google.dev/gemini-api/terms">condizioni dell’API Gemini</a> e <a href="https://policies.google.com/privacy?hl=it">le Norme sulla privacy di Google</a>. In base a esse, quando l’API Gemini è usata gratuitamente, Google può utilizzare i dati per migliorare i propri prodotti e persone possono esaminarli. Per gli utenti dello Spazio economico europeo, della Svizzera e del Regno Unito valgono le condizioni dei servizi a pagamento. Non inviare foto o testi con informazioni personali o riservate.</p>
+<p>L’app non condivide i tuoi dati con nessun altro. Non vendiamo dati e non li usiamo per pubblicità.</p>
+<h2>Health Connect</h2>
+<p>Forkado richiede due autorizzazioni: scrivere e leggere i dati nutrizionali.</p>
+<p><strong>Scrittura.</strong> Dopo che tocchi Salva, l’app scrive in Health Connect nome del piatto, tipo di pasto, ora, calorie, proteine, grassi e carboidrati.</p>
+<p><strong>Lettura (facoltativa).</strong> Se la consenti, l’app legge le calorie di oggi, comprese le voci di altre app, solo per mostrare nella schermata principale quanto hai mangiato oggi. Il totale non viene salvato né inviato, neanche a Gemini. Senza questa autorizzazione riconoscimento e salvataggio funzionano come sempre.</p>
+<p><strong>Apertura di Google Health.</strong> Toccando la scheda «Eaten today» si apre l’app Google Health (o la sua pagina su Google Play). Forkado non le trasmette dati.</p>
+<p>I dati di Health Connect sono usati solo per queste funzioni. Non li trasferiamo a terzi, non li vendiamo e non li usiamo per pubblicità o per valutare il merito creditizio. L’uso è conforme alle norme di Google Play sulle autorizzazioni Health Connect, compresi i requisiti di uso limitato (Limited Use).</p>
+<p>Altre app possono leggere queste voci solo se lo consenti in Health Connect.</p>
+<h2>Conservazione e sicurezza</h2>
+<ul>
+<li>La chiave API Gemini è conservata solo sul telefono, cifrata, ed è esclusa dai backup.</li>
+<li>L’ultima foto scattata resta nella cartella temporanea dell’app finché non ne scatti un’altra, svuoti la cache o disinstalli l’app.</li>
+<li>I dati nutrizionali restano in Health Connect finché non li elimini.</li>
+<li>La lingua del riconoscimento vocale è salvata sul telefono e può essere inclusa nel backup Android del tuo account Google.</li>
+<li>La durata di conservazione dei dati inviati a Gemini è stabilita da Google.</li>
+</ul>
+<h2>Come eliminare i dati</h2>
+<ul>
+<li><strong>Chiave API:</strong> tocca «Delete» nelle impostazioni di Forkado. La chiave si revoca in Google AI Studio.</li>
+<li><strong>Dati nutrizionali:</strong> eliminali in Health Connect, dove puoi anche revocare le autorizzazioni. La disinstallazione potrebbe non rimuoverli.</li>
+<li><strong>Dati sul telefono:</strong> cancella i dati dell’app nelle impostazioni Android o disinstallala.</li>
+<li><strong>Dati presso Google:</strong> sono gestiti da Google secondo le condizioni sopra indicate.</li>
+</ul>
+<p>Non deteniamo i tuoi dati, quindi non abbiamo nulla da eliminare da parte nostra.</p>
+<h2>Minori</h2>
+<p>L’app non è destinata ai bambini e non raccogliamo consapevolmente i loro dati.</p>
+<h2>Modifiche</h2>
+<p>Se l’informativa cambia, la nuova versione e la data compariranno in questa pagina.</p>
+<h2>Contatti</h2>
+<p>Per domande sulla privacy scrivi a <a href="mailto:forkado.app.support@gmail.com">forkado.app.support@gmail.com</a>. Non includere la chiave API.</p>
+</section>
+
+<section id="pt" lang="pt">
+<h1>Política de Privacidade do Forkado</h1>
+<p>Data de vigência: 29 de dezembro de 2026</p>
+<p>Esta tradução é fornecida por conveniência; em caso de divergência, prevalece a versão em inglês.</p>
+<p>O Forkado é um aplicativo Android que estima as calorias e os nutrientes dos alimentos a partir de foto, voz ou texto e os salva no Health Connect. Desenvolvedor: null-n5s (“nós”).</p>
+<p><strong>Em resumo:</strong> não temos servidores próprios e não recebemos os seus dados. O aplicativo não tem anúncios, ferramentas de análise nem contas. Fotos e descrições dos alimentos são enviadas diretamente ao Google Gemini para reconhecimento.</p>
+<h2>Dados usados pelo aplicativo</h2>
+<ul>
+<li><strong>Fotos dos alimentos.</strong> Uma foto tirada com a câmera ou escolhida por você na galeria. O aplicativo não acessa as suas outras fotos.</li>
+<li><strong>Descrições.</strong> Texto digitado ou ditado e esclarecimentos adicionados a uma foto.</li>
+<li><strong>Voz.</strong> O serviço de reconhecimento de fala do telefone (geralmente do Google) transforma a fala em texto. O Forkado não grava áudio e recebe apenas o texto. A sua voz é tratada segundo os termos desse serviço.</li>
+<li><strong>Dados nutricionais.</strong> Nome do prato, peso, calorias, proteínas, gorduras, carboidratos, nota de saúde e tipo de refeição.</li>
+<li><strong>A sua chave da API Gemini.</strong> Necessária para as solicitações ao Gemini.</li>
+<li><strong>Idioma do reconhecimento de fala,</strong> se você escolher um nas configurações.</li>
+</ul>
+<h2>Com quem os dados são compartilhados</h2>
+<p>Quando você inicia o reconhecimento, o aplicativo envia à API Google Gemini, por conexão segura (HTTPS), uma cópia reduzida da foto ou o texto da descrição, o seu esclarecimento, um código de idioma e a sua chave de API, apenas para reconhecer os alimentos e estimar os nutrientes.</p>
+<p>O Google trata esses dados segundo os próprios termos: <a href="https://ai.google.dev/gemini-api/terms">termos da API Gemini</a> e <a href="https://policies.google.com/privacy?hl=pt">a Política de Privacidade do Google</a>. De acordo com eles, quando a API Gemini é usada gratuitamente, o Google pode usar os dados para melhorar os seus produtos e pessoas podem analisá-los. Para usuários no Espaço Econômico Europeu, na Suíça e no Reino Unido aplicam-se os termos dos serviços pagos. Não envie fotos ou textos com informações pessoais ou confidenciais.</p>
+<p>O aplicativo não compartilha os seus dados com mais ninguém. Não vendemos dados nem os usamos para publicidade.</p>
+<h2>Health Connect</h2>
+<p>O Forkado pede duas permissões: gravar e ler dados de nutrição.</p>
+<p><strong>Gravação.</strong> Depois que você toca em Salvar, o aplicativo grava no Health Connect o nome do prato, o tipo de refeição, o horário, as calorias, as proteínas, as gorduras e os carboidratos.</p>
+<p><strong>Leitura (opcional).</strong> Se você permitir, o aplicativo obtém as calorias de hoje, incluindo registros de outros aplicativos, apenas para mostrar na tela principal quanto você comeu hoje. Esse total não é armazenado nem enviado, nem mesmo ao Gemini. Sem essa permissão, o reconhecimento e o salvamento funcionam normalmente.</p>
+<p><strong>Abertura do Google Health.</strong> Tocar no cartão “Eaten today” abre o aplicativo Google Health (ou a página dele no Google Play). O Forkado não lhe transmite dados.</p>
+<p>Os dados do Health Connect são usados somente para essas funções. Não os transferimos a terceiros, não os vendemos nem os usamos para publicidade ou avaliação de crédito. O uso segue a política de permissões do Health Connect do Google Play, incluindo os requisitos de uso limitado (Limited Use).</p>
+<p>Outros aplicativos só podem ler esses registros se você permitir no Health Connect.</p>
+<h2>Armazenamento e segurança</h2>
+<ul>
+<li>A chave da API Gemini fica somente no seu telefone, criptografada, e é excluída dos backups.</li>
+<li>A última foto da câmera fica na pasta temporária do aplicativo até você tirar outra, limpar o cache ou desinstalar o aplicativo.</li>
+<li>Os registros de nutrição ficam no Health Connect até você excluí-los.</li>
+<li>O idioma do reconhecimento de fala é salvo no telefone e pode entrar no backup Android da sua Conta do Google.</li>
+<li>O Google determina por quanto tempo guarda os dados enviados ao Gemini.</li>
+</ul>
+<h2>Como excluir os dados</h2>
+<ul>
+<li><strong>Chave de API:</strong> toque em “Delete” nas configurações do Forkado. A chave pode ser revogada no Google AI Studio.</li>
+<li><strong>Registros de nutrição:</strong> exclua-os no Health Connect, onde também é possível revogar as permissões. A desinstalação pode não removê-los.</li>
+<li><strong>Dados no telefone:</strong> limpe os dados do aplicativo nas configurações do Android ou desinstale-o.</li>
+<li><strong>Dados no Google:</strong> são administrados pelo Google conforme os termos acima.</li>
+</ul>
+<p>Não guardamos os seus dados, portanto não há nada para excluirmos do nosso lado.</p>
+<h2>Crianças</h2>
+<p>O aplicativo não se destina a crianças e não coletamos intencionalmente os dados delas.</p>
+<h2>Alterações</h2>
+<p>Se a política mudar, a nova versão e a data aparecerão nesta página.</p>
+<h2>Contato</h2>
+<p>Para dúvidas sobre privacidade, escreva para <a href="mailto:forkado.app.support@gmail.com">forkado.app.support@gmail.com</a>. Não inclua a sua chave de API.</p>
+</section>
+
+<section id="pl" lang="pl">
+<h1>Polityka prywatności Forkado</h1>
+<p>Data wejścia w życie: 29 grudnia 2026 r.</p>
+<p>Tłumaczenie udostępniono dla wygody; w razie rozbieżności obowiązuje wersja angielska.</p>
+<p>Forkado to aplikacja na Androida, która na podstawie zdjęcia, głosu lub tekstu szacuje kalorie i składniki odżywcze jedzenia i zapisuje je w Health Connect. Deweloper: null-n5s („my”).</p>
+<p><strong>W skrócie:</strong> nie mamy własnych serwerów i nie otrzymujemy Twoich danych. Aplikacja nie ma reklam, analityki ani kont. Zdjęcia i opisy jedzenia są wysyłane bezpośrednio do Google Gemini w celu rozpoznania.</p>
+<h2>Jakich danych używa aplikacja</h2>
+<ul>
+<li><strong>Zdjęcia jedzenia.</strong> Zdjęcie z aparatu lub wybrane przez Ciebie z galerii. Aplikacja nie ma dostępu do pozostałych zdjęć.</li>
+<li><strong>Opisy.</strong> Tekst wpisany lub podyktowany oraz uwagi dodane do zdjęcia.</li>
+<li><strong>Głos.</strong> Usługa rozpoznawania mowy w telefonie (zwykle Google) zamienia mowę na tekst. Forkado nie nagrywa dźwięku i otrzymuje tylko tekst. Do Twojego głosu mają zastosowanie warunki tej usługi.</li>
+<li><strong>Dane o żywieniu.</strong> Nazwa dania, waga, kalorie, białko, tłuszcz, węglowodany, ocena zdrowotności i rodzaj posiłku.</li>
+<li><strong>Twój klucz Gemini API.</strong> Potrzebny do zapytań do Gemini.</li>
+<li><strong>Język rozpoznawania mowy,</strong> jeśli wybierzesz go w ustawieniach.</li>
+</ul>
+<h2>Komu przekazywane są dane</h2>
+<p>Gdy uruchamiasz rozpoznawanie, aplikacja przesyła bezpiecznym połączeniem (HTTPS) do Google Gemini API pomniejszoną kopię zdjęcia lub tekst opisu, Twoją uwagę, kod języka i Twój klucz API, wyłącznie w celu rozpoznania jedzenia i oszacowania składników.</p>
+<p>Google przetwarza te dane na własnych zasadach: <a href="https://ai.google.dev/gemini-api/terms">warunki Gemini API</a> oraz <a href="https://policies.google.com/privacy?hl=pl">Politykę prywatności Google</a>. Zgodnie z nimi przy bezpłatnym korzystaniu z Gemini API Google może używać danych do ulepszania swoich produktów, a ludzie mogą je przeglądać. Dla użytkowników z Europejskiego Obszaru Gospodarczego, Szwajcarii i Wielkiej Brytanii obowiązują warunki usług płatnych. Nie przesyłaj zdjęć ani tekstów z danymi osobowymi lub poufnymi.</p>
+<p>Aplikacja nie udostępnia Twoich danych nikomu innemu. Nie sprzedajemy danych i nie używamy ich do reklam.</p>
+<h2>Health Connect</h2>
+<p>Forkado prosi o dwa uprawnienia: zapis i odczyt danych o żywieniu.</p>
+<p><strong>Zapis.</strong> Po naciśnięciu przycisku zapisu aplikacja zapisuje w Health Connect nazwę dania, rodzaj posiłku, czas, kalorie, białko, tłuszcz i węglowodany.</p>
+<p><strong>Odczyt (opcjonalny).</strong> Jeśli na to pozwolisz, aplikacja pobiera dzisiejsze kalorie, także wpisy innych aplikacji, tylko po to, by pokazać na ekranie głównym, ile dziś zjedzono. Suma nie jest przechowywana ani wysyłana, również do Gemini. Bez tego uprawnienia rozpoznawanie i zapis działają jak zwykle.</p>
+<p><strong>Otwieranie Google Health.</strong> Dotknięcie karty „Eaten today” otwiera aplikację Google Health (lub jej stronę w Google Play). Forkado nie przekazuje jej danych.</p>
+<p>Dane Health Connect służą wyłącznie do tych funkcji. Nie przekazujemy ich osobom trzecim, nie sprzedajemy i nie używamy do reklam ani oceny zdolności kredytowej. Ich wykorzystanie jest zgodne z zasadami Google Play dotyczącymi uprawnień Health Connect, w tym z wymogami ograniczonego użycia (Limited Use).</p>
+<p>Inne aplikacje mogą czytać te wpisy tylko za Twoją zgodą w Health Connect.</p>
+<h2>Przechowywanie i bezpieczeństwo</h2>
+<ul>
+<li>Klucz Gemini API jest przechowywany tylko w telefonie, zaszyfrowany, i nie trafia do kopii zapasowych.</li>
+<li>Ostatnie zdjęcie z aparatu pozostaje w folderze tymczasowym aplikacji do czasu zrobienia kolejnego, wyczyszczenia pamięci podręcznej lub odinstalowania.</li>
+<li>Wpisy o żywieniu pozostają w Health Connect, dopóki ich nie usuniesz.</li>
+<li>Wybrany język rozpoznawania mowy jest zapisany w telefonie i może trafić do kopii zapasowej Androida na Twoim koncie Google.</li>
+<li>O czasie przechowywania danych wysłanych do Gemini decyduje Google.</li>
+</ul>
+<h2>Jak usunąć dane</h2>
+<ul>
+<li><strong>Klucz API:</strong> naciśnij „Delete” w ustawieniach Forkado. Sam klucz możesz unieważnić w Google AI Studio.</li>
+<li><strong>Wpisy o żywieniu:</strong> usuń je w Health Connect, gdzie można też cofnąć uprawnienia. Odinstalowanie może ich nie usunąć.</li>
+<li><strong>Dane w telefonie:</strong> wyczyść dane aplikacji w ustawieniach Androida lub ją odinstaluj.</li>
+<li><strong>Dane w Google:</strong> zarządza nimi Google na powyższych warunkach.</li>
+</ul>
+<p>Nie mamy Twoich danych, więc nie mamy czego usuwać po naszej stronie.</p>
+<h2>Dzieci</h2>
+<p>Aplikacja nie jest przeznaczona dla dzieci i świadomie nie zbieramy ich danych.</p>
+<h2>Zmiany</h2>
+<p>W razie zmian nowa wersja i data pojawią się na tej stronie.</p>
+<h2>Kontakt</h2>
+<p>W sprawach prywatności napisz na <a href="mailto:forkado.app.support@gmail.com">forkado.app.support@gmail.com</a>. Nie dołączaj klucza API.</p>
+</section>
+
+<section id="uk" lang="uk">
+<h1>Політика конфіденційності Forkado</h1>
+<p>Дата набуття чинності: 29 грудня 2026 р.</p>
+<p>Переклад наведено для зручності; у разі розбіжностей чинною є англійська версія.</p>
+<p>Forkado — застосунок для Android, який за фото, голосом або текстом оцінює калорії та поживні речовини їжі й записує їх у Health Connect. Розробник: null-n5s («ми»).</p>
+<p><strong>Коротко:</strong> у нас немає власних серверів, і ми не отримуємо ваші дані. У застосунку немає реклами, аналітики та облікових записів. Фото й опис їжі надсилаються напряму в Google Gemini для розпізнавання.</p>
+<h2>Які дані використовує застосунок</h2>
+<ul>
+<li><strong>Фото їжі.</strong> Знімок з камери або фото, яке ви самі вибрали в галереї. До інших ваших фото доступу немає.</li>
+<li><strong>Описи їжі.</strong> Надрукований або надиктований текст і ваші уточнення до фото.</li>
+<li><strong>Голос.</strong> Служба розпізнавання мовлення телефона (зазвичай Google) перетворює мовлення на текст. Forkado не записує звук і отримує лише текст. Голос обробляється за правилами цієї служби.</li>
+<li><strong>Дані про харчування.</strong> Назва страви, вага, калорії, білки, жири, вуглеводи, оцінка корисності та прийом їжі.</li>
+<li><strong>Ваш ключ Gemini API.</strong> Потрібен для запитів до Gemini.</li>
+<li><strong>Мова розпізнавання мовлення,</strong> якщо ви вибрали її в налаштуваннях.</li>
+</ul>
+<h2>Кому передаються дані</h2>
+<p>Коли ви запускаєте розпізнавання, застосунок захищеним з’єднанням (HTTPS) надсилає в Google Gemini API зменшену копію фото або текст опису, ваше уточнення, код мови та ваш ключ API — лише щоб розпізнати їжу й оцінити її склад.</p>
+<p>Google обробляє ці дані за власними правилами: <a href="https://ai.google.dev/gemini-api/terms">умови Gemini API</a> та <a href="https://policies.google.com/privacy?hl=uk">Політика конфіденційності Google</a>. За ними під час безкоштовного користування Gemini API Google може використовувати дані для покращення своїх продуктів, і їх можуть переглядати люди. Для користувачів з Європейської економічної зони, Швейцарії та Великої Британії діють умови платних сервісів. Не надсилайте фото й текст з особистою чи конфіденційною інформацією.</p>
+<p>Нікому іншому застосунок ваші дані не передає. Ми не продаємо дані й не використовуємо їх для реклами.</p>
+<h2>Health Connect</h2>
+<p>Forkado запитує два дозволи: на запис і на читання даних про харчування.</p>
+<p><strong>Запис.</strong> Після натискання кнопки збереження застосунок записує в Health Connect назву страви, прийом їжі, час, калорії, білки, жири та вуглеводи.</p>
+<p><strong>Читання (за бажанням).</strong> Якщо дозволите, застосунок отримує калорії за сьогодні, зокрема записи інших застосунків, лише щоб показати на головному екрані, скільки з’їдено. Цю суму не зберігають і нікуди не надсилають, зокрема в Gemini. Без дозволу розпізнавання та запис працюють як зазвичай.</p>
+<p><strong>Перехід у Google Health.</strong> Натискання на картку «Eaten today» відкриває застосунок Google Health (або його сторінку в Google Play). Forkado йому нічого не передає.</p>
+<p>Дані Health Connect використовуються лише для цих функцій. Ми не передаємо їх третім особам, не продаємо та не використовуємо для реклами чи оцінки кредитоспроможності. Їх використання відповідає правилам Google Play щодо дозволів Health Connect, зокрема вимогам обмеженого використання (Limited Use).</p>
+<p>Інші застосунки можуть читати ці записи лише з вашого дозволу в Health Connect.</p>
+<h2>Зберігання та захист</h2>
+<ul>
+<li>Ключ Gemini API зберігається лише на телефоні в зашифрованому вигляді й не потрапляє в резервні копії.</li>
+<li>Останній знімок камери зберігається в тимчасовій теці застосунку, доки ви не зробите наступний, не очистите кеш або не видалите застосунок.</li>
+<li>Записи про харчування зберігаються в Health Connect, доки ви їх не видалите.</li>
+<li>Вибрана мова розпізнавання зберігається на телефоні й може потрапити в резервну копію Android у вашому обліковому записі Google.</li>
+<li>Строк зберігання даних, надісланих у Gemini, визначає Google.</li>
+</ul>
+<h2>Як видалити дані</h2>
+<ul>
+<li><strong>Ключ API:</strong> натисніть «Delete» у налаштуваннях Forkado. Сам ключ можна відкликати в Google AI Studio.</li>
+<li><strong>Записи про харчування:</strong> видаліть їх у Health Connect, там же можна відкликати дозволи. Видалення Forkado може не прибрати записи.</li>
+<li><strong>Дані на телефоні:</strong> очистіть дані застосунку в налаштуваннях Android або видаліть його.</li>
+<li><strong>Дані в Google:</strong> ними керує Google за наведеними вище правилами.</li>
+</ul>
+<p>Ми не маємо ваших даних, тож нам нічого видаляти зі свого боку.</p>
+<h2>Діти</h2>
+<p>Застосунок не призначений для дітей, і ми свідомо не збираємо їхні дані.</p>
+<h2>Зміни</h2>
+<p>Якщо політика зміниться, нова версія й дата з’являться на цій сторінці.</p>
+<h2>Контакти</h2>
+<p>Із питань конфіденційності пишіть на <a href="mailto:forkado.app.support@gmail.com">forkado.app.support@gmail.com</a>. Не надсилайте ключ API.</p>
 </section>
 </body>
 </html>
